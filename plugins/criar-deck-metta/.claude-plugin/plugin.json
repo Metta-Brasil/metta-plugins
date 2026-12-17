@@ -1,5 +1,5 @@
 {
   "name": "criar-deck-metta",
-  "description": "MetaDeck: gera (ou refaz) apresentações PPTX 100% fiéis ao design system da Metta, via copy-and-substitute do PPT Modelo Geral embutido, e anima o deck no fim (transição sóbria + entrada por clique conduzida pelo propósito de cada slide, com prévia em HTML aprovada pelo usuário). Use when o usuário disser \"usa o MetaDeck\", \"criar deck Metta\", \"montar apresentação Metta\", \"gerar PPT Metta\", \"refazer este deck no padrão Metta\", \"anima esse deck\", ou pedir uma proposta comercial / sessão estratégica / institucional / keynote / relatório no visual Metta.",
-  "version": "1.2.1"
+  "description": "MetaDeck: gera (ou refaz) apresentações PPTX fiéis ao design system da Metta, com o modelo embutido, e anima o deck no fim (transição sóbria e entrada por clique, com prévia aprovada). Use para \"usa o MetaDeck\", \"criar deck Metta\", \"gerar PPT Metta\", \"anima esse deck\".",
+  "version": "1.2.2"
 }
