@@ -1,0 +1,13 @@
+{
+  "name": "metta",
+  "description": "Plugins da Metta para o Claude Code.",
+  "owner": { "name": "Metta" },
+  "plugins": [
+    {
+      "name": "criar-deck-metta",
+      "source": "./plugins/criar-deck-metta",
+      "description": "MetaDeck: cria decks PPTX no design system da Metta e anima o deck (transição + entrada por clique) com prévia aprovada.",
+      "version": "1.2.1"
+    }
+  ]
+}
